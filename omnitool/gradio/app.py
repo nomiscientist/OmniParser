@@ -2,6 +2,7 @@
 python app.py --windows_host_url localhost:8006 --omniparser_server_url localhost:8000
 """
 
+import utils.session
 import os
 from datetime import datetime
 from enum import StrEnum
